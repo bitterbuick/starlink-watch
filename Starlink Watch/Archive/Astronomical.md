@@ -38,3 +38,4 @@
 - 2026-10-26 | **Propulsion Systems for a Starshade Rendezvous Mission with the Habitable World Observatory** — arXiv – Starlink https://arxiv.org/abs/2610.36200v2
 - 2026-11-06 | **Satellite Streaks in HETDEX: Spectra, Orbital Identification, and Survey Impact** — arXiv – Starlink https://arxiv.org/abs/2611.10301v1
 - 2026-11-15 | **SNU’s STARLINC AI Filters SpaceX Starlink Trails from Telescope Data - DongA Science** — News – Starlink astronomy impact https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xR1pIcm1ubElDNzRSTXdlamxrN0JMRTkwYUdFY2FtRzRkdzcyc3dWQ0JFWHN3Qm0xd1dQWjJBcEY3SFFOMWlvd0dnS3M2dGw5VXlJOA?oc=5
+- 2026-11-28 | **Starlink faces administrative charges over prison connectivity in Colombia - Digital Watch Observatory** — News – Starlink (all) https://news.google.com/rss/articles/CBMidEFVX3lxTE9Oa2tVRzJ0RlVvOUFCVUJZbW81X2NIM3BMYnJjVnZXMzdXSjd3cF9oSUFWVWR2THNuOGhDLXJlekIwQmlfN2h4MHpuMmUtS1FwVTY3S2tSWmNMb09Wdy1IT3pLbGNXWWo2dWx2U3Y1TmpNd2tp?oc=5

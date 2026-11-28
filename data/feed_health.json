@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T06:49:55Z",
+  "generated_at": "2026-11-28T22:24:25Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 689,
-  "entries_recent": 635,
-  "items_matched": 149,
+  "entries_seen": 720,
+  "entries_recent": 666,
+  "items_matched": 144,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,23 +15,23 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 52,
+      "matched": 47,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 71,
-      "recent": 71,
-      "matched": 35,
+      "entries": 70,
+      "recent": 70,
+      "matched": 36,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 66,
-      "recent": 66,
-      "matched": 25,
+      "entries": 67,
+      "recent": 67,
+      "matched": 23,
       "detail": ""
     },
     {
@@ -47,22 +47,22 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 12,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 30,
-      "recent": 30,
-      "matched": 4,
+      "entries": 62,
+      "recent": 62,
+      "matched": 6,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 31,
-      "recent": 31,
+      "entries": 30,
+      "recent": 30,
       "matched": 2,
       "detail": ""
     },
