@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T22:24:25Z",
+  "generated_at": "2026-11-29T06:05:00Z",
   "feeds_configured": 22,
-  "feeds_ok": 16,
-  "feeds_failed": 6,
+  "feeds_ok": 15,
+  "feeds_failed": 7,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 720,
-  "entries_recent": 666,
-  "items_matched": 144,
+  "entries_seen": 597,
+  "entries_recent": 571,
+  "items_matched": 113,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,31 +15,31 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 47,
+      "matched": 52,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 70,
-      "recent": 70,
-      "matched": 36,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starlink regulation & litigation",
-      "status": "ok",
-      "entries": 67,
-      "recent": 67,
-      "matched": 23,
+      "entries": 35,
+      "recent": 35,
+      "matched": 21,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 19,
-      "matched": 17,
+      "recent": 18,
+      "matched": 16,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink regulation & litigation",
+      "status": "ok",
+      "entries": 34,
+      "recent": 34,
+      "matched": 11,
       "detail": ""
     },
     {
@@ -47,31 +47,23 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 11,
+      "matched": 8,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 62,
-      "recent": 62,
-      "matched": 6,
+      "entries": 30,
+      "recent": 30,
+      "matched": 4,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 30,
-      "recent": 30,
-      "matched": 2,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "ok",
-      "entries": 40,
-      "recent": 11,
-      "matched": 2,
+      "entries": 47,
+      "recent": 47,
+      "matched": 1,
       "detail": ""
     },
     {
@@ -185,6 +177,14 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='exp"
     }
   ]
 }
