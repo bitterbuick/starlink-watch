@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T22:31:16Z",
+  "generated_at": "2026-11-30T06:45:18Z",
   "catalog_objects": 71472,
   "on_orbit": {
-    "total_kg": 20002950.0,
-    "starlink_kg": 4136023.5,
-    "other_kg": 15866926.5,
-    "starlink_share": 0.2068,
-    "starlink_objects": 11186,
-    "other_objects": 24428
+    "total_kg": 20001705.5,
+    "starlink_kg": 4135284.0,
+    "other_kg": 15866421.5,
+    "starlink_share": 0.2067,
+    "starlink_objects": 11184,
+    "other_objects": 24426
   },
   "reentry_by_year": [
     {
@@ -633,12 +633,12 @@
     },
     {
       "year": 2026,
-      "starlink_kg": 150822.0,
-      "other_kg": 344527.3,
-      "starlink_alumina_kg": 199537.5,
-      "other_alumina_kg": 319773.6,
-      "starlink_n": 513,
-      "other_n": 739
+      "starlink_kg": 151410.0,
+      "other_kg": 345032.3,
+      "starlink_alumina_kg": 200315.4,
+      "other_alumina_kg": 320156.3,
+      "starlink_n": 515,
+      "other_n": 741
     }
   ],
   "chart_from_year": 2000,
@@ -652,9 +652,9 @@
     "starlink_share_of_alumina": 0.4142
   },
   "cumulative_alumina": {
-    "with_starlink_kg": 26286201.0,
-    "without_starlink_kg": 25560397.9,
-    "delta_kg": 725803.1,
+    "with_starlink_kg": 26287361.6,
+    "without_starlink_kg": 25560780.6,
+    "delta_kg": 726581.0,
     "starlink_share": 0.0276
   },
   "assumptions": {
