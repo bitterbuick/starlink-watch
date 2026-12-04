@@ -1,29 +1,37 @@
 {
-  "generated_at": "2026-12-04T13:10:10Z",
+  "generated_at": "2026-12-04T23:00:48Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 681,
-  "entries_recent": 625,
-  "items_matched": 130,
+  "entries_seen": 751,
+  "entries_recent": 692,
+  "items_matched": 160,
   "items_kept": 80,
   "feeds": [
     {
+      "name": "News \u2013 Starshield",
+      "status": "ok",
+      "entries": 100,
+      "recent": 100,
+      "matched": 51,
+      "detail": ""
+    },
+    {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 70,
-      "recent": 70,
+      "entries": 69,
+      "recent": 69,
       "matched": 35,
       "detail": ""
     },
     {
-      "name": "News \u2013 Starshield",
+      "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 89,
-      "recent": 89,
-      "matched": 35,
+      "entries": 82,
+      "recent": 82,
+      "matched": 31,
       "detail": ""
     },
     {
@@ -35,19 +43,11 @@
       "detail": ""
     },
     {
-      "name": "News \u2013 Starlink regulation & litigation",
-      "status": "ok",
-      "entries": 35,
-      "recent": 35,
-      "matched": 16,
-      "detail": ""
-    },
-    {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 18,
-      "matched": 15,
+      "recent": 15,
+      "matched": 12,
       "detail": ""
     },
     {
@@ -61,9 +61,9 @@
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 32,
-      "recent": 32,
-      "matched": 1,
+      "entries": 45,
+      "recent": 45,
+      "matched": 3,
       "detail": ""
     },
     {
