@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T06:17:24Z",
+  "generated_at": "2026-12-06T22:40:01Z",
   "feeds_configured": 22,
-  "feeds_ok": 15,
-  "feeds_failed": 7,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 747,
-  "entries_recent": 687,
-  "items_matched": 157,
+  "entries_seen": 746,
+  "entries_recent": 686,
+  "items_matched": 155,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 51,
+      "matched": 52,
       "detail": ""
     },
     {
@@ -29,17 +29,17 @@
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 88,
-      "recent": 88,
-      "matched": 32,
+      "entries": 79,
+      "recent": 79,
+      "matched": 28,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 64,
-      "recent": 64,
-      "matched": 14,
+      "entries": 65,
+      "recent": 65,
+      "matched": 15,
       "detail": ""
     },
     {
@@ -61,8 +61,8 @@
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 46,
-      "recent": 46,
+      "entries": 44,
+      "recent": 44,
       "matched": 3,
       "detail": ""
     },
@@ -124,11 +124,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
+      "status": "ok",
+      "entries": 10,
+      "recent": 10,
       "matched": 0,
-      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
+      "detail": ""
     },
     {
       "name": "Phys.org \u2013 Space News",
@@ -173,8 +173,8 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 12,
-      "recent": 12,
+      "entries": 11,
+      "recent": 11,
       "matched": 0,
       "detail": ""
     },
