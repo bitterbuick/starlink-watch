@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T22:37:40Z",
+  "generated_at": "2026-12-06T06:17:24Z",
   "feeds_configured": 22,
-  "feeds_ok": 16,
-  "feeds_failed": 6,
+  "feeds_ok": 15,
+  "feeds_failed": 7,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 758,
-  "entries_recent": 699,
-  "items_matched": 165,
+  "entries_seen": 747,
+  "entries_recent": 687,
+  "items_matched": 157,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 53,
+      "matched": 51,
       "detail": ""
     },
     {
@@ -23,14 +23,14 @@
       "status": "ok",
       "entries": 68,
       "recent": 68,
-      "matched": 36,
+      "matched": 33,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 87,
-      "recent": 87,
+      "entries": 88,
+      "recent": 88,
       "matched": 32,
       "detail": ""
     },
@@ -39,7 +39,7 @@
       "status": "ok",
       "entries": 64,
       "recent": 64,
-      "matched": 16,
+      "matched": 14,
       "detail": ""
     },
     {
@@ -54,15 +54,15 @@
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 15,
-      "matched": 12,
+      "recent": 14,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 48,
-      "recent": 48,
+      "entries": 46,
+      "recent": 46,
       "matched": 3,
       "detail": ""
     },
@@ -124,11 +124,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "ok",
-      "entries": 10,
-      "recent": 10,
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
       "matched": 0,
-      "detail": ""
+      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
     },
     {
       "name": "Phys.org \u2013 Space News",
