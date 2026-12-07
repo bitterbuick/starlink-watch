@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T22:40:01Z",
+  "generated_at": "2026-12-07T06:46:23Z",
   "feeds_configured": 22,
-  "feeds_ok": 16,
-  "feeds_failed": 6,
+  "feeds_ok": 15,
+  "feeds_failed": 7,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 746,
-  "entries_recent": 686,
-  "items_matched": 155,
+  "entries_seen": 708,
+  "entries_recent": 678,
+  "items_matched": 157,
   "items_kept": 80,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "entries": 68,
       "recent": 68,
-      "matched": 33,
+      "matched": 34,
       "detail": ""
     },
     {
@@ -31,14 +31,14 @@
       "status": "ok",
       "entries": 79,
       "recent": 79,
-      "matched": 28,
+      "matched": 29,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 65,
-      "recent": 65,
+      "entries": 66,
+      "recent": 66,
       "matched": 15,
       "detail": ""
     },
@@ -47,7 +47,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 12,
+      "matched": 14,
       "detail": ""
     },
     {
@@ -55,23 +55,15 @@
       "status": "ok",
       "entries": 40,
       "recent": 14,
-      "matched": 11,
+      "matched": 10,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 44,
-      "recent": 44,
+      "entries": 45,
+      "recent": 45,
       "matched": 3,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "ok",
-      "entries": 40,
-      "recent": 10,
-      "matched": 1,
       "detail": ""
     },
     {
@@ -185,6 +177,14 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Err"
     }
   ]
 }
