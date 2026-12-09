@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T04:50:50Z",
+  "generated_at": "2026-12-09T01:42:34Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 744,
-  "entries_recent": 685,
-  "items_matched": 158,
+  "entries_seen": 758,
+  "entries_recent": 700,
+  "items_matched": 165,
   "items_kept": 80,
   "feeds": [
     {
@@ -21,17 +21,25 @@
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 69,
-      "recent": 69,
-      "matched": 37,
+      "entries": 68,
+      "recent": 68,
+      "matched": 36,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 75,
-      "recent": 75,
-      "matched": 30,
+      "entries": 81,
+      "recent": 81,
+      "matched": 35,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink re-entry & atmosphere",
+      "status": "ok",
+      "entries": 64,
+      "recent": 64,
+      "matched": 17,
       "detail": ""
     },
     {
@@ -39,14 +47,6 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 14,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starlink re-entry & atmosphere",
-      "status": "ok",
-      "entries": 68,
-      "recent": 68,
       "matched": 14,
       "detail": ""
     },
@@ -61,8 +61,8 @@
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 42,
-      "recent": 42,
+      "entries": 54,
+      "recent": 54,
       "matched": 2,
       "detail": ""
     },
@@ -70,7 +70,7 @@
       "name": "arXiv \u2013 satellite constellations",
       "status": "ok",
       "entries": 40,
-      "recent": 11,
+      "recent": 12,
       "matched": 2,
       "detail": ""
     },
@@ -173,8 +173,8 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 11,
-      "recent": 11,
+      "entries": 12,
+      "recent": 12,
       "matched": 0,
       "detail": ""
     },
