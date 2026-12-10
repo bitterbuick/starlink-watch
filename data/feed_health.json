@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T01:42:34Z",
+  "generated_at": "2026-12-10T06:06:57Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 758,
-  "entries_recent": 700,
-  "items_matched": 165,
+  "entries_seen": 747,
+  "entries_recent": 692,
+  "items_matched": 154,
   "items_kept": 80,
   "feeds": [
     {
@@ -19,27 +19,27 @@
       "detail": ""
     },
     {
-      "name": "News \u2013 Starlink security & outages",
+      "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 68,
-      "recent": 68,
-      "matched": 36,
+      "entries": 74,
+      "recent": 74,
+      "matched": 30,
       "detail": ""
     },
     {
-      "name": "News \u2013 Starlink regulation & litigation",
+      "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 81,
-      "recent": 81,
-      "matched": 35,
+      "entries": 62,
+      "recent": 62,
+      "matched": 30,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 64,
-      "recent": 64,
-      "matched": 17,
+      "entries": 66,
+      "recent": 66,
+      "matched": 16,
       "detail": ""
     },
     {
@@ -47,22 +47,22 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 14,
+      "matched": 15,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 14,
+      "recent": 16,
       "matched": 10,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 54,
-      "recent": 54,
+      "entries": 53,
+      "recent": 53,
       "matched": 2,
       "detail": ""
     },
@@ -70,7 +70,7 @@
       "name": "arXiv \u2013 satellite constellations",
       "status": "ok",
       "entries": 40,
-      "recent": 12,
+      "recent": 13,
       "matched": 2,
       "detail": ""
     },
@@ -173,8 +173,8 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 12,
-      "recent": 12,
+      "entries": 13,
+      "recent": 13,
       "matched": 0,
       "detail": ""
     },
