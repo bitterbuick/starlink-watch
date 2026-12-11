@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T06:06:46Z",
-  "active_count": 11159,
-  "decayed_total": 328,
-  "on_orbit_mass_kg": 4126040.2,
-  "reentered_mass_kg": 96432.0,
-  "alumina_kg": 127579.5,
+  "generated_at": "2026-12-11T07:57:39Z",
+  "active_count": 11156,
+  "decayed_total": 331,
+  "on_orbit_mass_kg": 4124931.0,
+  "reentered_mass_kg": 97314.0,
+  "alumina_kg": 128746.4,
   "assumptions": {
     "masses": {
       "v1": 260,
