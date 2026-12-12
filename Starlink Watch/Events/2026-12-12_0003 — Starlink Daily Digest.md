@@ -1,0 +1,45 @@
+## Starlink Daily Digest — 2026-12-12
+
+### Environmental
+4 new item(s) flagged: “Starlink deorbits 1,000 satellites over communications concerns - Engineering and Technology Magazine” (News – Starlink re-entry & atmosphere); “Why Starlink plans to deorbit 1,000 satellites — and what may remain - Periskopi” (News – Starlink re-entry & atmosphere); “SpaceX to deorbit 1,000 Starlink satellites under new safety rules - NewsBytes” (News – Starlink re-entry & atmosphere). Plus 1 more item(s) in the archive below.
+
+### Cybersecurity
+1 new item(s) flagged: “Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables — JPMorgan CEO Jamie Dimon eager to test SpaceX network amid Russia, China, and Iran cable threats - Tom's Hardware” (News – Starlink (all)).
+
+### Astronomical
+No new Starlink-specific astronomical items detected in monitored feeds.
+
+### Regulatory
+9 new item(s) flagged: “Space Command nominee eases concerns over control of Starshield network - Military Times” (News – Starshield); “Starshield speed restrictions remain in place despite talks with US – Sienik - Цензор.НЕТ” (News – Starlink security & outages); “Ukraine, US discuss Starshield restrictions, but speed limits remain in place – diplomat - Ukrinform” (News – Starshield). Plus 6 more item(s) in the archive below.
+
+## Summary of Changes
+| Domain | Updates Detected |
+|-------|-------------------|
+| Environmental | Yes |
+| Cybersecurity | Yes |
+| Astronomical | No |
+| Regulatory | Yes |
+
+**Archive — Environmental**
+- 2026-12-11 | **Starlink deorbits 1,000 satellites over communications concerns - Engineering and Technology Magazine** — News – Starlink re-entry & atmosphere https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlBuSnpQbC1qRWZQRVFuX1R4YUtYRlFEVE9RLWRhSHEwbm5Qd1Y1MnlSeDBxZFlZOHVoWTViU3FXbWJWVDl5Q1RKNXZ1WGZjQkpYc25GOExNR3AyNlZjekF5TGNZYl92MGRKU3RnTFNRcHY1aVBSUzk3dEFMTzJtcXhHdWlUMkhTcWhIRkptaGdycDhSR3VDZW92a3dlMkJL?oc=5
+- 2026-12-11 | **Why Starlink plans to deorbit 1,000 satellites — and what may remain - Periskopi** — News – Starlink re-entry & atmosphere https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmktTWx3WHFUT3FQUDJtTm1xQmFoVnZZQUljcEpiOHVNeTN0d1BLbEVocnRZYzNsbnZzbDczaHVaNGcwNFQzTWJOMnR0ekNWSms5VWhUQjZCdzcwY0hDQ2phSEFkTGFIdFREU2wyQkxBbkdSSzRkcVdhLTJ5UWd3ZUg5YmE3Vm05LWptZw?oc=5
+- 2026-12-11 | **SpaceX to deorbit 1,000 Starlink satellites under new safety rules - NewsBytes** — News – Starlink re-entry & atmosphere https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWFuOWNLN2VaYzMyR0htQ0V2ZlE4dXc5R0ZJUXNoUDlQc2FIZmdWUkt1UU5FUy0zaVdPOGZxc3gweHBORkQxajhfTUNQMHZZbVV5YXQ0dDhqMktZTWhtQTNMV2hKVzZkVHQzbkNGMXJudC1hd3NxeUhwWUtfRTdnblhVZDhhYzJ1b1IwWWM2VWJ1N2NVLThQQkxBMHJFNV9aMEdjR1liYTlQOG5YRE1jRXFR?oc=5
+- 2026-12-11 | **SpaceX Plans to Deorbit 1,000 Starlink Satellites, Aiming for Safe Disposal Over Open Oceans - The Uttam Hindu** — News – Starlink re-entry & atmosphere https://news.google.com/rss/articles/CBMizgFBVV95cUxPSklLTlhTSVlNcUd6cE5xcUh5a1kweHV3dXZwZ1duYTkydm1lMXhxUkg0eUJhMjktbEtPbmJ2Y3kydUFCY2taams0QW9xTFloT0R5X3BtN0IwYVJZNXNDNl9lNGtFay1qS1h2QlVXYlVPeUNFb3VrSDNobW5xMGF4dzBOU3E1UEk0QVVic21sTTg0STkwVGpUQWd6LWNEZk9ObVJUWjFrTUFfbWd5NjIzSzZpMWFrRnpKODduc2FlQmpId3RvTHBENW96LXBuZ9IB0wFBVV95cUxQbVpzYU4yelk1c0tUbDl2MmRRcDhrVGd3SHpiUnJhSWhDdXlPRzRBMUh6cElZM09jZ2ExRUFyNUJVbUFYSzlOU3J5SGRQb01UWEZMLWk5Zm5MczdYaHBwNTFTU2pSVVBrdzFSNmhqTTI3ZktXOWc2MUM4SXU3M3Z1aTZ4RjFoVzBaR0JUWUN1ZWs4Ri1JRFgwVERKSU1ZT3pSLXBGR2tJZXJhXzlMUlg5TlhkZjAyUksycXJERzVsZU1RRXp1Y0piWHhWRm05M1VyR2ZB?oc=5
+
+**Archive — Cybersecurity**
+- 2026-12-07 | **Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables — JPMorgan CEO Jamie Dimon eager to test SpaceX network amid Russia, China, and Iran cable threats - Tom's Hardware** — News – Starlink (all) https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUnlYRXk3SVRPaWxfY0lMMmszTzk1Mzk1d0RSdl8zcnFzWHJTM2d2U2xlUFlXTDl0UVYzd1N2VERCaXNPdnh1UEtyMDliNl8yQld5U2ZrQi1BVnZ3N0JBNVI1YnVWaDljSnZsdElGanZ0LW9tSTJ6SHlmVE1KYkh4VVFvLUdwOW5zSnFfdkVFZDkwXzNvNEc3NUNhaF85bUpYdDJocWtHVk40X19Jc3VXRlhYendCaWl5MUJkYS1JUS16aHV0MDFFY2h4dy1aMEpSS1ludExTeXJZenIxNXo4SFFXa0MyTlRKa1FpdEhuSU5VMHByUWlENERGcEJ2MmF0SUlvZGVSeENXbnRZRGlOLWRZZW9ydFJzY1lQbl9TbkdrX1BSNlJVVFRWTXVrSnJFQ2hUc2MxVnk?oc=5
+
+**Archive — Astronomical**
+No change
+
+**Archive — Regulatory**
+- 2026-12-11 | **Space Command nominee eases concerns over control of Starshield network - Military Times** — News – Starshield https://news.google.com/rss/articles/CBMi0gFBVV95cUxONDhmd3VHdnVIbUZxbWFvM0V6c1IxUFNpY19iVGV2dnRYd3ZVRnJxQmtsUGZZRklSOHZRaWxYaDlSSjRLcldyRTJ5UG1yODBXSkIzZG1HLWh4T0QzV2NFTnZDTkFmTVZFRVJDOUs5MGRPcHBzN0ttZHg1ME1VR2lzaWdZbWNfTWxwZE93SnJjdDZZNVR0VkxUaHl4RnVGc01GN1BaSmJPX0UwU2J1MWE3cXlYa0pQU0lTZXVubk1yNXpLdE1MeEVrM1RJNTByZDdJUEE?oc=5
+- 2026-12-11 | **Starshield speed restrictions remain in place despite talks with US – Sienik - Цензор.НЕТ** — News – Starlink security & outages https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUwteE56MEZqMkEyWXhqVm42aUVFWWhCQWtsbXBuZG11bDhvWVpTazRNbG1HaDZGM1pMVEdGYUdrVVVqUURsd1RxLVR2T29DVzhYTVlNMVZUeE9xSndLR21rZENjU3R1QUlLTk0yRm1JT09JbC1kelVNWTRMVnVhS0IwZENNdUZ0bVR5c1dsb1EwaC1EWDRza0FETDFqd1RHS3RpcWZ5cVh5VUU2Wmc?oc=5
+- 2026-12-11 | **Ukraine, US discuss Starshield restrictions, but speed limits remain in place – diplomat - Ukrinform** — News – Starshield https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeE9UU3EyQ0ZSNmxGUTVxYXlONjViTWY5T1MxcG0xQmxaUWI5OFFsV202RGZJMDBxT29oSklKdk0zRlNuSzRnMUJUc0RjM0ktUGl2YU9hUnIzQXB1UUp2NGdSbG80ZjVpWkFoNTh4VWRGaXZoT3dNOEQ1VDdwb1kwX0JMWmtsMERRUTR1ZExuaFJSUElhaE5tSHNxbkxsX1dIY2RENERLMUFtTTlBeXBQVEJ6b0JpdHRSN3hmcTdhTU5ZVWJlYXNOYWduYy1PM3p6UEdNRUZB0gHbAUFVX3lxTE8wc2JMWlBhNF9UeU5MbUYtMkJoVHFtcXZTd0NXdEJ1MzdmdkRGS1J0N09ESVhLRVoxZm9pZGg0djZEekcxYVJGLWtnOXIzR1RXRmJXZWpHalJ2MmFKYTA1WEF5WVFacGRaN2tacGh5LUdMOHR4WkNIY1kydjlhN2g0YWJRV3RLVzhjWkpNZjEyVG9HT3gtcVZJY3RlVW0yUTYzT0lEVmdJdWFxYXdKUHk0OWVtQzNNdkpqWDJ3bFhKQnotekk2VlVDWm9xVmRiNXZSS1JZZ1dRTS1Wbw?oc=5
+- 2026-12-11 | **Ukraine's Starshield Restrictions Near One Month As Kyiv Warns Of High Costs Amid Russian Strikes - Radio Free Europe/Radio Liberty** — News – Starshield https://news.google.com/rss/articles/CBMiekFVX3lxTE43YlB6ZEdaako3MktkdV9rN1Z3REZTMnF6cVN5a0xXZ01KaW11SUx4dVMxWUZVVXZDVzU3V0JEaVpWSUF4MFhmMzlPYUt4LWhwZFF4ZmRtcG90R3dqOGhJR3ZBUVpteEI5WExpSVZRcHJMa3UwUGI3cXR30gF8QVVfeXFMTjVzZE44WVMzbzBkSXpEakRKdVBIQl9abjVfWkp5MG1VZWhmSGVIYWRrZkJWY2JJNkRIXy1wWXpIaHY4Qi1FVkVWeFVKaEhadmZoZUtCSUtZdnZtQWQ2UUFkTXVHajN0bU13a0xJZWxIYThJZ1BiWWdqanFqTA?oc=5
+- 2026-12-10 | **Starlink's Holiday Discounts Are Hiding the True Impact of Surge Pricing - PCMag** — News – Starlink (all) https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUM2Tm80YXBycVZ0amI1em5jdG9nS25Ua0JPRkhBWWpWZjRfcmNHd2pyVHJPY2RaNi1VeHFiWHBucmNOdm52c3BEOGNHcmlvcHJTMzhTTEFVTEZ2eUlfa2hMbWl0VlhzVktzbjAxV2pWR2hFVFY0VHZ3ZjNTaEp5eDRBYmlNR19KZC1mLWhFUC1QTmN2RVdvZW9jQjlhUVE?oc=5
+- 2026-12-10 | **‘Why am I doing your job?’ Musk and Hegseth criticised for Ukraine Starlink throttling - The Independent** — News – Starlink security & outages https://news.google.com/rss/articles/CBMinwFBVV95cUxQMFFHelphQWQxYlhROHR2ekRzdkVfVkQtaTZxNURPX0YtaDdOLThvdkJYVXFtMlFvaDdta3ZLMExkbk9FV2NNdkc0Um8wcU5UT01GNFcyMTQ0cDBoQ2NObE5MMTF6YXVtWkhxeHlDWmR3LXRfdGFpMm1BbjdFTG1leklwNDI5bjdqTzd4REtEaFhDbzN1Ql9NZDR6N0NhTjg?oc=5
+- 2026-11-30 | **Elon Musk Melts Down After Jaw-Dropping Starlink and USAID Revelations - Yahoo** — News – Starlink (all) https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhfYzhuV24zaEJUZVJNYkpJVkNCT3puNHlRUWxlSHE2bERmbkMybkpLYllZcElXOVVaQmtEVDVXRXhjN1VFVHQxTTZubEpFVGRDWEV3OTZkdEt6ZHJYdXQwUjBmdHU5LXdJbEhFN1UzSGg3QklTVFJVLUhfd0RONEwyM0xlY2E3LXh6Mw?oc=5
+- 2026-11-26 | **No GPS, no Starlink, no problem! Ukrainian schoolboy builds AI-powered drone autopilot that works without satellite signals, wins presidential award - Education Times** — News – Starlink security & outages https://news.google.com/rss/articles/CBMitAJBVV95cUxOV2UzdkFvVjZkRVp0MzNDQTZRZzFlV1Q4ZmFvcENoRk1ycFE0NVo1WXJBSUlWZkRhQkpGZ3JpdU9pbDR5aVZQdTZWNHFET19sRVc5QTBMTExTbkZkRldwWHJCcmJKdzBkZTdOZ1lJeVNmVS1pQXdIVWJWOUlab0pRVGZOUFYzRVB1dEpxXzVpV19iMGN4UXZLN2FmdlJGVjRwdFFkd2x5V1pROGRKR0tOam5ySks1c2FOVGFibWowSEFzNzdsT3dBSUVXeFNQTGVFa0pIX1didGtrTDhGZUMzRFJ6WTFJZllfNFA4b2VwSVhvbWRpZHpCcVlFWXdQUnUxNHZTdkFkQlBfX1huT2JFNlk3NUhzOHltMVpGM21yNmZLSDExcmZjcE5TTDJlcVFVeWN6Zw?oc=5
+- 2026-11-22 | **US Democrat threatens to block SpaceX funding over Ukraine’s Starshield slowdown - Firstpost** — News – Starshield https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjZwMmVjTDVRZmFBOG43WngxOUZiYjVSeU4zeUVwNzFHSF9FRnd4OFdMUFJYMnpRNXZIZUlJTDhqMktmSXBOVENtdEUyZkZHa0ZGYXNsX3dGZjlqQWZmNXpPU0U2cjZkM3lVS01PQVJnY2FiUWVwbEFYeGJhUDZHbnJuN0ZTSnJTZy11VUVMSkcwT1llckdsNFB4SXFJX0dLV2JkZzF3QjRFR2hGZFk4WHFITUFzSVpVWm11UnZaUFYyWVnSAcgBQVVfeXFMUGxKTENVVzVyYW5LSXpRMEthb29mYk90OUQxNUVWNzltZVhlWnVHRVB0UDRRRUsxMEZkQWota1RXSXdVVnpTM0ZkZ0ZpZ1JZR05aS1NSOWdBT3BEZnJTWkR6a3J5LUZBTlhFOG41Ri03ckJESjFKYllXYmxuTC1xZjM5QWxVdl9RbFotLVd6TTVqZE1NZER4bHFTRG03azZkbkR4UExpMkhlc09nWU5aTk5TZUl5Zml3Mkh1V3JLVzZwNVpKZms0SVo?oc=5
+
