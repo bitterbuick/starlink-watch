@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T08:03:46Z",
+  "generated_at": "2026-12-13T06:15:39Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 738,
-  "entries_recent": 683,
-  "items_matched": 145,
+  "entries_seen": 739,
+  "entries_recent": 684,
+  "items_matched": 138,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,31 +15,31 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 52,
+      "matched": 50,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 64,
-      "recent": 64,
+      "entries": 65,
+      "recent": 65,
       "matched": 25,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 61,
-      "recent": 61,
+      "entries": 63,
+      "recent": 63,
       "matched": 23,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 69,
-      "recent": 69,
-      "matched": 17,
+      "entries": 68,
+      "recent": 68,
+      "matched": 14,
       "detail": ""
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 13,
+      "matched": 12,
       "detail": ""
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "entries": 52,
       "recent": 52,
-      "matched": 3,
+      "matched": 2,
       "detail": ""
     },
     {
@@ -173,8 +173,8 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 13,
-      "recent": 13,
+      "entries": 12,
+      "recent": 12,
       "matched": 0,
       "detail": ""
     },
