@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T06:10:01Z",
+  "generated_at": "2026-12-15T12:29:28Z",
   "feeds_configured": 22,
   "feeds_ok": 14,
-  "feeds_failed": 8,
-  "feeds_empty": 0,
+  "feeds_failed": 7,
+  "feeds_empty": 1,
   "feeds_skipped": 0,
-  "entries_seen": 656,
-  "entries_recent": 652,
-  "items_matched": 131,
+  "entries_seen": 700,
+  "entries_recent": 646,
+  "items_matched": 148,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,23 +15,23 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 52,
+      "matched": 45,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 62,
-      "recent": 62,
+      "entries": 67,
+      "recent": 67,
       "matched": 25,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 62,
-      "recent": 62,
-      "matched": 22,
+      "entries": 71,
+      "recent": 71,
+      "matched": 24,
       "detail": ""
     },
     {
@@ -39,7 +39,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 16,
+      "matched": 18,
       "detail": ""
     },
     {
@@ -47,15 +47,39 @@
       "status": "ok",
       "entries": 67,
       "recent": 67,
-      "matched": 14,
+      "matched": 18,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "ok",
+      "entries": 40,
+      "recent": 17,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 54,
-      "recent": 54,
+      "entries": 65,
+      "recent": 65,
+      "matched": 4,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 13,
       "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "Space.com (All)",
+      "status": "ok",
+      "entries": 50,
+      "recent": 50,
+      "matched": 1,
       "detail": ""
     },
     {
@@ -108,11 +132,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "ok",
-      "entries": 10,
-      "recent": 10,
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
       "matched": 0,
-      "detail": ""
+      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
     },
     {
       "name": "Phys.org \u2013 Space News",
@@ -147,44 +171,20 @@
       "detail": "GET https://skyandtelescope.org/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://skyandtelescope.org/feed/"
     },
     {
-      "name": "Space.com (All)",
-      "status": "ok",
-      "entries": 50,
-      "recent": 50,
-      "matched": 0,
-      "detail": ""
-    },
-    {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 12,
-      "recent": 12,
+      "entries": 11,
+      "recent": 11,
       "matched": 0,
       "detail": ""
     },
     {
       "name": "The Register \u2013 Security",
-      "status": "ok",
-      "entries": 50,
-      "recent": 50,
+      "status": "empty",
+      "entries": 0,
+      "recent": 0,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='export.arxiv.org', port=44"
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='exp"
     }
   ]
 }
