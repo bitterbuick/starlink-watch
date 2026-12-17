@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T22:55:51Z",
+  "generated_at": "2026-12-17T04:58:35Z",
   "feeds_configured": 22,
-  "feeds_ok": 14,
-  "feeds_failed": 7,
-  "feeds_empty": 1,
+  "feeds_ok": 13,
+  "feeds_failed": 9,
+  "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 727,
-  "entries_recent": 673,
-  "items_matched": 173,
+  "entries_seen": 697,
+  "entries_recent": 693,
+  "items_matched": 165,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 49,
+      "matched": 52,
       "detail": ""
     },
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 33,
+      "matched": 30,
       "detail": ""
     },
     {
@@ -31,31 +31,23 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 26,
+      "matched": 29,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 67,
-      "recent": 67,
-      "matched": 26,
+      "entries": 68,
+      "recent": 68,
+      "matched": 27,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 65,
-      "recent": 65,
-      "matched": 22,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "ok",
-      "entries": 40,
-      "recent": 17,
-      "matched": 11,
+      "entries": 64,
+      "recent": 64,
+      "matched": 23,
       "detail": ""
     },
     {
@@ -64,14 +56,6 @@
       "entries": 67,
       "recent": 67,
       "matched": 3,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "ok",
-      "entries": 40,
-      "recent": 13,
-      "matched": 2,
       "detail": ""
     },
     {
@@ -180,11 +164,27 @@
     },
     {
       "name": "The Register \u2013 Security",
-      "status": "empty",
+      "status": "ok",
+      "entries": 50,
+      "recent": 50,
+      "matched": 0,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "error",
       "entries": 0,
       "recent": 0,
       "matched": 0,
-      "detail": ""
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='export.arxiv.org', port=44"
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Err"
     }
   ]
 }
