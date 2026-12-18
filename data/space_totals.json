@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T20:20:45Z",
+  "generated_at": "2026-12-18T20:21:21Z",
   "catalog_objects": 71673,
   "on_orbit": {
-    "total_kg": 20075097.1,
-    "starlink_kg": 4121973.0,
-    "other_kg": 15953124.1,
+    "total_kg": 20071212.7,
+    "starlink_kg": 4120494.0,
+    "other_kg": 15950718.7,
     "starlink_share": 0.2053,
-    "starlink_objects": 11148,
-    "other_objects": 24590
+    "starlink_objects": 11144,
+    "other_objects": 24583
   },
   "reentry_by_year": [
     {
@@ -625,37 +625,37 @@
     {
       "year": 2025,
       "starlink_kg": 197274.0,
-      "other_kg": 403912.7,
+      "other_kg": 403912.8,
       "starlink_alumina_kg": 260993.5,
-      "other_alumina_kg": 369126.8,
+      "other_alumina_kg": 369126.9,
       "starlink_n": 671,
-      "other_n": 1235
+      "other_n": 1236
     },
     {
       "year": 2026,
-      "starlink_kg": 161994.0,
-      "other_kg": 363869.7,
-      "starlink_alumina_kg": 214318.1,
-      "other_alumina_kg": 338528.1,
-      "starlink_n": 551,
-      "other_n": 778
+      "starlink_kg": 163170.0,
+      "other_kg": 366275.0,
+      "starlink_alumina_kg": 215873.9,
+      "other_alumina_kg": 340876.7,
+      "starlink_n": 555,
+      "other_n": 784
     }
   ],
   "chart_from_year": 2000,
   "latest_complete_year": 2025,
   "latest_year_delta": {
-    "reentered_kg_with_starlink": 601186.7,
-    "reentered_kg_without_starlink": 403912.7,
-    "alumina_kg_with_starlink": 630120.3,
-    "alumina_kg_without_starlink": 369126.8,
+    "reentered_kg_with_starlink": 601186.8,
+    "reentered_kg_without_starlink": 403912.8,
+    "alumina_kg_with_starlink": 630120.4,
+    "alumina_kg_without_starlink": 369126.9,
     "alumina_delta_kg": 260993.5,
     "starlink_share_of_alumina": 0.4142
   },
   "cumulative_alumina": {
-    "with_starlink_kg": 26319736.1,
-    "without_starlink_kg": 25579152.4,
-    "delta_kg": 740583.7,
-    "starlink_share": 0.0281
+    "with_starlink_kg": 26323640.6,
+    "without_starlink_kg": 25581501.1,
+    "delta_kg": 742139.5,
+    "starlink_share": 0.0282
   },
   "assumptions": {
     "note": "SATCAT publishes radar cross-section, not mass. Non-Starlink masses are RCS-derived estimates; Starlink objects use the generation mass mix in starlink_config.yml.",

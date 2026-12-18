@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T04:22:58Z",
+  "generated_at": "2026-12-18T20:21:30Z",
   "feeds_configured": 22,
-  "feeds_ok": 14,
-  "feeds_failed": 8,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 710,
-  "entries_recent": 706,
-  "items_matched": 161,
+  "entries_seen": 796,
+  "entries_recent": 740,
+  "items_matched": 168,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,19 +15,19 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 49,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starshield",
-      "status": "ok",
-      "entries": 100,
-      "recent": 100,
-      "matched": 33,
+      "matched": 50,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink (all)",
+      "status": "ok",
+      "entries": 100,
+      "recent": 100,
+      "matched": 32,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starshield",
       "status": "ok",
       "entries": 100,
       "recent": 100,
@@ -37,25 +37,41 @@
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 67,
-      "recent": 67,
-      "matched": 25,
+      "entries": 68,
+      "recent": 68,
+      "matched": 23,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 66,
-      "recent": 66,
-      "matched": 19,
+      "entries": 69,
+      "recent": 69,
+      "matched": 16,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "ok",
+      "entries": 40,
+      "recent": 17,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 66,
-      "recent": 66,
-      "matched": 3,
+      "entries": 69,
+      "recent": 69,
+      "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 11,
+      "matched": 2,
       "detail": ""
     },
     {
@@ -157,8 +173,8 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 12,
-      "recent": 12,
+      "entries": 11,
+      "recent": 11,
       "matched": 0,
       "detail": ""
     },
@@ -169,22 +185,6 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='export.arxiv.org', port=44"
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPConnectionPool(host='expo"
     }
   ]
 }
