@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T20:21:30Z",
+  "generated_at": "2026-12-19T04:16:39Z",
   "feeds_configured": 22,
-  "feeds_ok": 16,
-  "feeds_failed": 6,
+  "feeds_ok": 13,
+  "feeds_failed": 9,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 796,
-  "entries_recent": 740,
-  "items_matched": 168,
+  "entries_seen": 708,
+  "entries_recent": 704,
+  "items_matched": 148,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 50,
+      "matched": 48,
       "detail": ""
     },
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 32,
+      "matched": 30,
       "detail": ""
     },
     {
@@ -31,7 +31,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 31,
+      "matched": 30,
       "detail": ""
     },
     {
@@ -39,7 +39,7 @@
       "status": "ok",
       "entries": 68,
       "recent": 68,
-      "matched": 23,
+      "matched": 22,
       "detail": ""
     },
     {
@@ -51,35 +51,11 @@
       "detail": ""
     },
     {
-      "name": "arXiv \u2013 Starlink",
-      "status": "ok",
-      "entries": 40,
-      "recent": 17,
-      "matched": 11,
-      "detail": ""
-    },
-    {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 69,
-      "recent": 69,
+      "entries": 71,
+      "recent": 71,
       "matched": 2,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "ok",
-      "entries": 40,
-      "recent": 11,
-      "matched": 2,
-      "detail": ""
-    },
-    {
-      "name": "Space.com (All)",
-      "status": "ok",
-      "entries": 50,
-      "recent": 50,
-      "matched": 1,
       "detail": ""
     },
     {
@@ -112,7 +88,7 @@
       "entries": 0,
       "recent": 0,
       "matched": 0,
-      "detail": "GET https://www.esa.int/rssfeed/Our_Activities/Space_Safety failed after 2 attempt(s): 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_Safety"
+      "detail": "GET https://www.esa.int/rssfeed/Our_Activities/Space_Safety failed after 2 attempt(s): HTTPSConnectionPool(host='www.esa.int', port=443): Read timed out. (read timeout=20)"
     },
     {
       "name": "Guardian \u2013 Environment",
@@ -132,11 +108,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "ok",
-      "entries": 10,
-      "recent": 10,
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
       "matched": 0,
-      "detail": ""
+      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
     },
     {
       "name": "Phys.org \u2013 Space News",
@@ -171,6 +147,14 @@
       "detail": "GET https://skyandtelescope.org/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://skyandtelescope.org/feed/"
     },
     {
+      "name": "Space.com (All)",
+      "status": "ok",
+      "entries": 50,
+      "recent": 50,
+      "matched": 0,
+      "detail": ""
+    },
+    {
       "name": "SpaceNews (All)",
       "status": "ok",
       "entries": 11,
@@ -185,6 +169,22 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Error for url: https://exp"
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Err"
     }
   ]
 }
