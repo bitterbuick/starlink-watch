@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T04:16:39Z",
+  "generated_at": "2026-12-19T19:35:02Z",
   "feeds_configured": 22,
-  "feeds_ok": 13,
-  "feeds_failed": 9,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 708,
-  "entries_recent": 704,
-  "items_matched": 148,
+  "entries_seen": 798,
+  "entries_recent": 741,
+  "items_matched": 166,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,15 +15,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 48,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starlink (all)",
-      "status": "ok",
-      "entries": 100,
-      "recent": 100,
-      "matched": 30,
+      "matched": 52,
       "detail": ""
     },
     {
@@ -31,23 +23,39 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 30,
+      "matched": 32,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink (all)",
+      "status": "ok",
+      "entries": 100,
+      "recent": 100,
+      "matched": 27,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 68,
-      "recent": 68,
-      "matched": 22,
+      "entries": 69,
+      "recent": 69,
+      "matched": 24,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 69,
-      "recent": 69,
+      "entries": 68,
+      "recent": 68,
       "matched": 16,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "ok",
+      "entries": 40,
+      "recent": 17,
+      "matched": 11,
       "detail": ""
     },
     {
@@ -55,6 +63,14 @@
       "status": "ok",
       "entries": 71,
       "recent": 71,
+      "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 10,
       "matched": 2,
       "detail": ""
     },
@@ -88,7 +104,7 @@
       "entries": 0,
       "recent": 0,
       "matched": 0,
-      "detail": "GET https://www.esa.int/rssfeed/Our_Activities/Space_Safety failed after 2 attempt(s): HTTPSConnectionPool(host='www.esa.int', port=443): Read timed out. (read timeout=20)"
+      "detail": "GET https://www.esa.int/rssfeed/Our_Activities/Space_Safety failed after 2 attempt(s): 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_Safety"
     },
     {
       "name": "Guardian \u2013 Environment",
@@ -108,11 +124,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
+      "status": "ok",
+      "entries": 10,
+      "recent": 10,
       "matched": 0,
-      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
+      "detail": ""
     },
     {
       "name": "Phys.org \u2013 Space News",
@@ -169,22 +185,6 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Error for url: https://exp"
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Err"
     }
   ]
 }
