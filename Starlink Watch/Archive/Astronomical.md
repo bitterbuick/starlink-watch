@@ -42,3 +42,4 @@
 - 2026-11-30 | **SpaceX disputes allegations of military use of Starlink in Iran - Digital Watch Observatory** — News – Starshield https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZl95OWJLYW5nRTVpMVNVSUJIRklSOVpVQ1BQU1J4eVphbzVFNk41OHYwUkJDVXowdmxkNWRFV21TR3FNNTBMbF9landoNGlCcFliaTJ4Y283eHl6NFFCS3RWbHBHY0NZeWNxa0JDUXlhNjllRThZNkNheEw0aW8?oc=5
 - 2026-12-09 | **The Brightness of Starlink Version 3 Satellites** — arXiv – Starlink https://arxiv.org/abs/2612.15623v1
 - 2026-12-11 | **One million satellites in the night sky: a physical simulation of the naked-eye visibility of the Starmind constellation** — arXiv – Starlink https://arxiv.org/abs/2612.18584v1
+- 2026-12-17 | **Modeling Observed Spacecraft Glints with Localized Specular Patches** — arXiv – Starlink https://arxiv.org/abs/2612.30818v1
