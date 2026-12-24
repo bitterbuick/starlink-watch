@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-24T05:13:21Z",
+  "generated_at": "2026-12-24T21:05:13Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 736,
-  "entries_recent": 680,
-  "items_matched": 142,
+  "entries_seen": 726,
+  "entries_recent": 667,
+  "items_matched": 147,
   "items_kept": 80,
   "feeds": [
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 94,
-      "recent": 94,
-      "matched": 50,
+      "entries": 96,
+      "recent": 96,
+      "matched": 51,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 66,
-      "recent": 66,
+      "entries": 65,
+      "recent": 65,
       "matched": 25,
       "detail": ""
     },
@@ -31,7 +31,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 22,
+      "matched": 24,
       "detail": ""
     },
     {
@@ -39,39 +39,39 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 16,
+      "matched": 20,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 19,
-      "matched": 15,
+      "recent": 18,
+      "matched": 14,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 23,
-      "recent": 23,
-      "matched": 10,
+      "entries": 25,
+      "recent": 25,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 63,
-      "recent": 63,
-      "matched": 2,
+      "entries": 50,
+      "recent": 50,
+      "matched": 1,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 satellite constellations",
       "status": "ok",
       "entries": 40,
-      "recent": 9,
-      "matched": 2,
+      "recent": 7,
+      "matched": 1,
       "detail": ""
     },
     {
