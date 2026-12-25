@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T04:58:25Z",
+  "generated_at": "2026-12-25T21:09:02Z",
   "feeds_configured": 22,
-  "feeds_ok": 14,
-  "feeds_failed": 8,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 651,
-  "entries_recent": 647,
-  "items_matched": 133,
+  "entries_seen": 725,
+  "entries_recent": 662,
+  "items_matched": 145,
   "items_kept": 80,
   "feeds": [
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 98,
-      "recent": 98,
-      "matched": 53,
+      "entries": 92,
+      "recent": 92,
+      "matched": 51,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 65,
-      "recent": 65,
-      "matched": 23,
+      "entries": 66,
+      "recent": 66,
+      "matched": 25,
       "detail": ""
     },
     {
@@ -31,7 +31,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 23,
+      "matched": 22,
       "detail": ""
     },
     {
@@ -39,22 +39,38 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 22,
+      "matched": 21,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "ok",
+      "entries": 40,
+      "recent": 16,
+      "matched": 12,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 25,
-      "recent": 25,
+      "entries": 26,
+      "recent": 26,
       "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 53,
-      "recent": 53,
+      "entries": 51,
+      "recent": 51,
+      "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 6,
       "matched": 1,
       "detail": ""
     },
@@ -94,7 +110,7 @@
       "name": "Guardian \u2013 Environment",
       "status": "ok",
       "entries": 34,
-      "recent": 30,
+      "recent": 29,
       "matched": 0,
       "detail": ""
     },
@@ -169,22 +185,6 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Error for url: https://exp"
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='exp"
     }
   ]
 }
