@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T04:43:44Z",
-  "catalog_objects": 71761,
+  "generated_at": "2026-12-27T20:26:10Z",
+  "catalog_objects": 71768,
   "on_orbit": {
-    "total_kg": 20102151.0,
+    "total_kg": 20106551.0,
     "starlink_kg": 4124931.0,
-    "other_kg": 15977220.0,
+    "other_kg": 15981620.0,
     "starlink_share": 0.2052,
     "starlink_objects": 11156,
-    "other_objects": 24629
+    "other_objects": 24636
   },
   "reentry_by_year": [
     {
