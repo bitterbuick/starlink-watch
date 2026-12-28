@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T20:26:22Z",
+  "generated_at": "2026-12-28T05:09:46Z",
   "feeds_configured": 22,
-  "feeds_ok": 16,
-  "feeds_failed": 6,
+  "feeds_ok": 15,
+  "feeds_failed": 7,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 708,
-  "entries_recent": 644,
-  "items_matched": 141,
+  "entries_seen": 664,
+  "entries_recent": 635,
+  "items_matched": 136,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "status": "ok",
       "entries": 74,
       "recent": 74,
-      "matched": 46,
+      "matched": 47,
       "detail": ""
     },
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "entries": 67,
       "recent": 67,
-      "matched": 26,
+      "matched": 24,
       "detail": ""
     },
     {
@@ -31,7 +31,7 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 24,
+      "matched": 23,
       "detail": ""
     },
     {
@@ -39,15 +39,15 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 17,
+      "matched": 16,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 31,
-      "recent": 31,
-      "matched": 13,
+      "entries": 29,
+      "recent": 29,
+      "matched": 12,
       "detail": ""
     },
     {
@@ -61,17 +61,9 @@
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 46,
-      "recent": 46,
+      "entries": 44,
+      "recent": 44,
       "matched": 2,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "ok",
-      "entries": 40,
-      "recent": 5,
-      "matched": 1,
       "detail": ""
     },
     {
@@ -185,6 +177,14 @@
       "recent": 50,
       "matched": 0,
       "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "error",
+      "entries": 0,
+      "recent": 0,
+      "matched": 0,
+      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='exp"
     }
   ]
 }
