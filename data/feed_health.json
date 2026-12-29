@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-28T05:09:46Z",
+  "generated_at": "2026-12-29T00:29:16Z",
   "feeds_configured": 22,
-  "feeds_ok": 15,
-  "feeds_failed": 7,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 664,
-  "entries_recent": 635,
-  "items_matched": 136,
+  "entries_seen": 718,
+  "entries_recent": 653,
+  "items_matched": 157,
   "items_kept": 80,
   "feeds": [
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 74,
-      "recent": 74,
-      "matched": 47,
+      "entries": 76,
+      "recent": 76,
+      "matched": 49,
       "detail": ""
     },
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "entries": 67,
       "recent": 67,
-      "matched": 24,
+      "matched": 25,
       "detail": ""
     },
     {
@@ -31,7 +31,15 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 23,
+      "matched": 25,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink security & outages",
+      "status": "ok",
+      "entries": 40,
+      "recent": 40,
+      "matched": 22,
       "detail": ""
     },
     {
@@ -39,31 +47,39 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 16,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starlink security & outages",
-      "status": "ok",
-      "entries": 29,
-      "recent": 29,
-      "matched": 12,
+      "matched": 20,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 16,
+      "recent": 15,
       "matched": 12,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 44,
-      "recent": 44,
+      "entries": 47,
+      "recent": 47,
       "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "The Register \u2013 Security",
+      "status": "ok",
+      "entries": 50,
+      "recent": 50,
+      "matched": 1,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 5,
+      "matched": 1,
       "detail": ""
     },
     {
@@ -165,26 +181,10 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 11,
-      "recent": 11,
+      "entries": 9,
+      "recent": 9,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "The Register \u2013 Security",
-      "status": "ok",
-      "entries": 50,
-      "recent": 50,
-      "matched": 0,
-      "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): HTTPSConnectionPool(host='exp"
     }
   ]
 }
