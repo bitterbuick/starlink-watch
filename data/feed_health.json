@@ -1,36 +1,44 @@
 {
-  "generated_at": "2026-12-30T05:22:12Z",
+  "generated_at": "2026-12-30T21:51:54Z",
   "feeds_configured": 22,
-  "feeds_ok": 14,
-  "feeds_failed": 7,
-  "feeds_empty": 1,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
+  "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 699,
-  "entries_recent": 636,
-  "items_matched": 185,
+  "entries_seen": 764,
+  "entries_recent": 700,
+  "items_matched": 209,
   "items_kept": 80,
   "feeds": [
     {
       "name": "News \u2013 Starlink regulation & litigation",
       "status": "ok",
-      "entries": 99,
-      "recent": 99,
-      "matched": 57,
+      "entries": 100,
+      "recent": 100,
+      "matched": 64,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 58,
-      "recent": 58,
-      "matched": 41,
+      "entries": 59,
+      "recent": 59,
+      "matched": 43,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 65,
-      "recent": 65,
+      "entries": 66,
+      "recent": 66,
+      "matched": 31,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink (all)",
+      "status": "ok",
+      "entries": 100,
+      "recent": 100,
       "matched": 28,
       "detail": ""
     },
@@ -39,30 +47,30 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 25,
-      "detail": ""
-    },
-    {
-      "name": "News \u2013 Starlink (all)",
-      "status": "ok",
-      "entries": 100,
-      "recent": 100,
-      "matched": 20,
+      "matched": 28,
       "detail": ""
     },
     {
       "name": "arXiv \u2013 Starlink",
       "status": "ok",
       "entries": 40,
-      "recent": 16,
-      "matched": 12,
+      "recent": 15,
+      "matched": 11,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink astronomy impact",
       "status": "ok",
-      "entries": 49,
-      "recent": 49,
+      "entries": 51,
+      "recent": 51,
+      "matched": 2,
+      "detail": ""
+    },
+    {
+      "name": "The Register \u2013 Security",
+      "status": "ok",
+      "entries": 50,
+      "recent": 50,
       "matched": 1,
       "detail": ""
     },
@@ -124,11 +132,11 @@
     },
     {
       "name": "NASASpaceflight",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
+      "status": "ok",
+      "entries": 10,
+      "recent": 10,
       "matched": 0,
-      "detail": "GET https://www.nasaspaceflight.com/feed/ failed after 2 attempt(s): 403 Client Error: Forbidden for url: https://www.nasaspaceflight.com/feed/"
+      "detail": ""
     },
     {
       "name": "Phys.org \u2013 Space News",
@@ -175,14 +183,6 @@
       "status": "ok",
       "entries": 9,
       "recent": 9,
-      "matched": 0,
-      "detail": ""
-    },
-    {
-      "name": "The Register \u2013 Security",
-      "status": "empty",
-      "entries": 0,
-      "recent": 0,
       "matched": 0,
       "detail": ""
     }
