@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T05:24:18Z",
+  "generated_at": "2026-12-31T21:44:09Z",
   "feeds_configured": 22,
-  "feeds_ok": 14,
-  "feeds_failed": 8,
+  "feeds_ok": 16,
+  "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 679,
-  "entries_recent": 675,
-  "items_matched": 197,
+  "entries_seen": 760,
+  "entries_recent": 696,
+  "items_matched": 218,
   "items_kept": 80,
   "feeds": [
     {
@@ -15,23 +15,23 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 67,
+      "matched": 71,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 56,
-      "recent": 56,
-      "matched": 41,
+      "entries": 59,
+      "recent": 59,
+      "matched": 43,
       "detail": ""
     },
     {
       "name": "News \u2013 Starlink re-entry & atmosphere",
       "status": "ok",
-      "entries": 65,
-      "recent": 65,
-      "matched": 32,
+      "entries": 64,
+      "recent": 64,
+      "matched": 34,
       "detail": ""
     },
     {
@@ -47,7 +47,15 @@
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 26,
+      "matched": 25,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 Starlink",
+      "status": "ok",
+      "entries": 40,
+      "recent": 15,
+      "matched": 10,
       "detail": ""
     },
     {
@@ -55,6 +63,14 @@
       "status": "ok",
       "entries": 50,
       "recent": 50,
+      "matched": 3,
+      "detail": ""
+    },
+    {
+      "name": "SecurityWeek",
+      "status": "ok",
+      "entries": 10,
+      "recent": 10,
       "matched": 1,
       "detail": ""
     },
@@ -63,6 +79,14 @@
       "status": "ok",
       "entries": 50,
       "recent": 50,
+      "matched": 1,
+      "detail": ""
+    },
+    {
+      "name": "arXiv \u2013 satellite constellations",
+      "status": "ok",
+      "entries": 40,
+      "recent": 5,
       "matched": 1,
       "detail": ""
     },
@@ -139,14 +163,6 @@
       "detail": "GET https://www.scientificamerican.com/feed/space/ failed after 2 attempt(s): 404 Client Error: Not Found for url: https://www.scientificamerican.com/feed/space/"
     },
     {
-      "name": "SecurityWeek",
-      "status": "ok",
-      "entries": 10,
-      "recent": 10,
-      "matched": 0,
-      "detail": ""
-    },
-    {
       "name": "Sky & Telescope",
       "status": "error",
       "entries": 0,
@@ -165,26 +181,10 @@
     {
       "name": "SpaceNews (All)",
       "status": "ok",
-      "entries": 9,
-      "recent": 9,
+      "entries": 8,
+      "recent": 8,
       "matched": 0,
       "detail": ""
-    },
-    {
-      "name": "arXiv \u2013 Starlink",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:starlink&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Error for url: https://exp"
-    },
-    {
-      "name": "arXiv \u2013 satellite constellations",
-      "status": "error",
-      "entries": 0,
-      "recent": 0,
-      "matched": 0,
-      "detail": "GET http://export.arxiv.org/api/query?search_query=all:%22satellite%20constellation%22&sortBy=submittedDate&sortOrder=descending&max_results=40 failed after 2 attempt(s): 429 Client Error: Unknown Err"
     }
   ]
 }
