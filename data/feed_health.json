@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T21:59:24Z",
+  "generated_at": "2027-01-02T05:12:10Z",
   "feeds_configured": 22,
   "feeds_ok": 16,
   "feeds_failed": 6,
   "feeds_empty": 0,
   "feeds_skipped": 0,
-  "entries_seen": 762,
-  "entries_recent": 699,
-  "items_matched": 223,
+  "entries_seen": 761,
+  "entries_recent": 698,
+  "items_matched": 224,
   "items_kept": 80,
   "feeds": [
     {
@@ -21,9 +21,17 @@
     {
       "name": "News \u2013 Starlink security & outages",
       "status": "ok",
-      "entries": 63,
-      "recent": 63,
-      "matched": 46,
+      "entries": 62,
+      "recent": 62,
+      "matched": 45,
+      "detail": ""
+    },
+    {
+      "name": "News \u2013 Starlink (all)",
+      "status": "ok",
+      "entries": 100,
+      "recent": 100,
+      "matched": 34,
       "detail": ""
     },
     {
@@ -35,19 +43,11 @@
       "detail": ""
     },
     {
-      "name": "News \u2013 Starlink (all)",
-      "status": "ok",
-      "entries": 100,
-      "recent": 100,
-      "matched": 29,
-      "detail": ""
-    },
-    {
       "name": "News \u2013 Starshield",
       "status": "ok",
       "entries": 100,
       "recent": 100,
-      "matched": 28,
+      "matched": 26,
       "detail": ""
     },
     {
@@ -63,7 +63,7 @@
       "status": "ok",
       "entries": 45,
       "recent": 45,
-      "matched": 4,
+      "matched": 3,
       "detail": ""
     },
     {

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T21:59:16Z",
+  "generated_at": "2027-01-02T05:11:33Z",
   "catalog_objects": 71849,
   "on_orbit": {
-    "total_kg": 20130223.7,
-    "starlink_kg": 4123452.0,
+    "total_kg": 20123938.0,
+    "starlink_kg": 4117166.2,
     "other_kg": 16006771.7,
-    "starlink_share": 0.2048,
-    "starlink_objects": 11152,
+    "starlink_share": 0.2046,
+    "starlink_objects": 11135,
     "other_objects": 24681
   },
   "reentry_by_year": [
@@ -633,29 +633,38 @@
     },
     {
       "year": 2026,
-      "starlink_kg": 175812.0,
+      "starlink_kg": 177576.0,
       "other_kg": 379651.8,
-      "starlink_alumina_kg": 232599.3,
+      "starlink_alumina_kg": 234933.0,
       "other_alumina_kg": 353663.2,
-      "starlink_n": 598,
+      "starlink_n": 604,
       "other_n": 809
+    },
+    {
+      "year": 2027,
+      "starlink_kg": 3234.0,
+      "other_kg": 0.0,
+      "starlink_alumina_kg": 4278.6,
+      "other_alumina_kg": 0.0,
+      "starlink_n": 11,
+      "other_n": 0
     }
   ],
   "chart_from_year": 2000,
   "latest_complete_year": 2026,
   "latest_year_delta": {
-    "reentered_kg_with_starlink": 555463.8,
+    "reentered_kg_with_starlink": 557227.8,
     "reentered_kg_without_starlink": 379651.8,
-    "alumina_kg_with_starlink": 586262.5,
+    "alumina_kg_with_starlink": 588596.2,
     "alumina_kg_without_starlink": 353663.2,
-    "alumina_delta_kg": 232599.3,
-    "starlink_share_of_alumina": 0.3967
+    "alumina_delta_kg": 234933.0,
+    "starlink_share_of_alumina": 0.3991
   },
   "cumulative_alumina": {
-    "with_starlink_kg": 26353152.7,
+    "with_starlink_kg": 26359765.0,
     "without_starlink_kg": 25594287.8,
-    "delta_kg": 758864.9,
-    "starlink_share": 0.0288
+    "delta_kg": 765477.2,
+    "starlink_share": 0.029
   },
   "assumptions": {
     "note": "SATCAT publishes radar cross-section, not mass. Non-Starlink masses are RCS-derived estimates; Starlink objects use the generation mass mix in starlink_config.yml.",
